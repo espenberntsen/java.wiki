@@ -11,4 +11,4 @@ fun Int.add(number: Int) = this + add
 println("5 + 5 = 5.add(5)")
 ```
 
-Mer info på [Kotlin siden](kotlin.md)
+Mer info på [Kotlin siden](Kotlin.md)
